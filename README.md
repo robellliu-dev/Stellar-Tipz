@@ -443,3 +443,10 @@ Built with ❤️ for the Scaffold Stellar Hackathon
 ⚡ **Powered by Stellar** | � **Built with Soroban** | 🛠️ **Made with Scaffold Stellar**
 
 </div>
+
+
+## Contributors
+
+- Thanks to all contributors!
+
+Last updated: 2026-03-25
